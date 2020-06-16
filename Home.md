@@ -1,1 +1,1 @@
-Welcome to the sport-services wiki!
+Данное приложения представляет из себя сервис по записи на тренировочные занятия к тренерам и бронированию тренерами помещений для занятий. Реализовано приложение при помощи Spring Boot, Spring Security, Hibernate, Docker, Thymeleaf, H2, JUnit, Mockito. 
